@@ -155,7 +155,7 @@ const CONFIG = {
       image: "datgov.png",   
       link: "", repo: "https://github.com/catharinacindy14-hue/learngovernancingdata" 
     },
-    { title: "Point of Sales Cafe", year: 2026, category: "Software", tags: ["Java", "Netbeans"],
+    { title: "Point of Sales Cafe", year: 2026, category: "Software", tags: ["Java", "Netbeans", "SQL"],
       desc: "A system for managing food and beverage sales transactions and raw material inventory in a cafe",
       points: [
         "Developed a Point of Sale (POS) application to manage cafe sales transactions, menu data, and raw material inventory.",
