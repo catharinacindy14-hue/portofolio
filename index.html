@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofolio – Nama Kamu</title>
+  <meta name="description" content="Portofolio data engineer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#home" class="logo"></a>
+      <button class="menu-btn" aria-label="Buka menu" aria-expanded="false">Menu</button>
+      <ul class="menu">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#tentang">About Me</a></li>
+        <li><a href="#akademik">Experience</a></li>
+        <li><a href="#proyek">Projects</a></li>
+        <li><a href="#keahlian">Skills</a></li>
+        <li><a href="#sertifikat">Certifications</a></li>
+      </ul>
+      <a href="#kontak" class="btn btn-fill nav-cta">Contact me</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="orb o1" aria-hidden="true"></div>
+    <div class="orb o2" aria-hidden="true"></div>
+    <div class="hello" aria-hidden="true">HELLO</div>
+
+    <div class="hero-text">
+      <p class="eyebrow">Hi, I'm <span data-name></span></p>
+      <h1><span class="typed"></span><i class="caret"></i></h1>
+      <p class="sub" data-intro></p>
+      <div class="actions">
+        <a href="#kontak" class="btn btn-fill magnet">Say Hello</a>
+        <a href="#proyek" class="btn btn-line magnet">View Projects</a>
+        <a href="#" class="btn btn-line magnet" id="cv-btn" hidden download>Download CV</a>
+      </div>
+    </div>
+
+    <div class="photo" id="photo">
+      <svg viewBox="0 0 200 240" role="img" aria-label="Tempat foto profil">
+        <circle cx="100" cy="78" r="46"/><path d="M10 240c0-62 40-96 90-96s90 34 90 96z"/>
+      </svg>
+    </div>
+
+    <ul class="social side" data-socials aria-label="Media sosial"></ul>
+  </section>
+
+  <section class="stats" aria-label="Ringkasan"></section>
+
+  <main>
+    <section id="tentang" class="block about reveal">
+      <h2>About me</h2>
+      <div data-about></div>
+    </section>
+
+    <section id="akademik" class="block split reveal">
+      <h2>Academic experience</h2>
+      <div id="akademik-list"></div>
+    </section>
+
+    <section id="organisasi" class="block split reveal">
+      <h2>Organizational experience</h2>
+      <div id="organisasi-list"></div>
+    </section>
+
+    <section id="proyek" class="block reveal">
+      <h2>Projects</h2>
+      <h3>Showcasing my work in data engineering, analytics, and software development</h3>
+      <div class="filters" role="group" aria-label="Filter proyek"></div>
+      <div class="grid"></div>
+    </section>
+
+    <section id="keahlian" class="block reveal">
+      <h2>Skills</h2>
+      <h3 class="sub-h">Technical Skills</h3>
+      <div class="skill-grid"></div>
+      <p class="legend"><i></i> Dashed line = under study</p>
+      <h3 class="sub-h soft-h">Soft Skills</h3>
+      <div class="sk-card soft-card"><ul class="chips" id="soft"></ul></div>
+    </section>
+
+    <section id="sertifikat" class="block reveal">
+      <h2>Certifications</h2>
+      <div class="certs"></div>
+    </section>
+
+    <section id="kontak" class="block contact reveal">
+      <div>
+        <h2>Contact Me</h2>
+        <ul class="social big" data-socials-contact></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> <span data-name></span></footer>
+
+  <dialog id="modal" aria-labelledby="m-title">
+    <button class="close" aria-label="Tutup">×</button>
+    <div id="m-body"></div>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
